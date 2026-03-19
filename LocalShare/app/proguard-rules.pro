@@ -1,0 +1,5 @@
+-keep class com.localshare.** { *; }
+-keep class com.google.zxing.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn com.google.zxing.**
